@@ -3,3 +3,4 @@ fonts/
 .env
 .DS_Store
 __pycache__/
+SPEC.md
