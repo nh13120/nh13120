@@ -22,7 +22,7 @@ THEMES = {
 NAME = "Nicolas Hong"
 LINE1 = "I build AI agents and the orchestration behind them."
 LINE2 = "Who does what, which rules they follow, and how their work gets checked."
-TAGS = "MIT Sloan / L’Oréal / Unstructrd"
+TAGS = "MIT Sloan / L’Oréal / MIT Media Lab"
 
 
 class Font:

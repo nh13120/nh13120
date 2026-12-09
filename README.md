@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/card-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-desktop-dark.svg">
-  <img src="assets/card-desktop-light.svg" width="100%" alt="Nicolas Hong. I build AI agents and the orchestration behind them. Who does what, which rules they follow, and how their work gets checked. MIT Sloan, L'Oréal, Unstructrd.">
+  <img src="assets/card-desktop-light.svg" width="100%" alt="Nicolas Hong. I build AI agents and the orchestration behind them. Who does what, which rules they follow, and how their work gets checked. MIT Sloan, L'Oréal, MIT Media Lab.">
 </picture>
 
 **I build AI agents and the orchestration behind them.**<br>
