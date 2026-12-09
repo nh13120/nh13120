@@ -1,0 +1,5 @@
+.venv/
+fonts/
+.env
+.DS_Store
+__pycache__/
